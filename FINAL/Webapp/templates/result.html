@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ICS Anomaly Detection</title>
+    <link rel="shortcut icon" href="../static/favicon.png" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="../static/css/style.css" />
+  </head>
+  <body>
+    <section class="intro">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-5 d-flex align-items-center">
+            <div class="intro-content">
+              <h1>
+                Your result is ready! <br />
+                <span style="font-weight: 800; color: #1f82b4">
+                  </span
+                >
+              </h1>
+
+
+
+ <h1>Result: {{result}}</h1>
+              <br/>
+ <h1>Attack Type: {{type}}</h1>
+
+ <h2>Feature Scores</h2>
+
+              <!-- Added table starts here -->
+              <table class="table table-bordered mt-4">
+                <thead class="table-light">
+                  <tr>
+                    <th>Feature</th>
+                    <th>Score</th>
+                  </tr>
+                </thead>
+              <tbody>
+                  <tr><td>{{features[0]}}</td><td>{{scores[0]}}</td></tr>
+                  <tr><td>{{features[1]}}</td><td>{{scores[1]}}</td></tr>
+                  <tr><td>{{features[2]}}</td><td>{{scores[2]}}</td></tr>
+                  <tr><td>{{features[3]}}</td><td>{{scores[3]}}</td></tr>
+                  <tr><td>{{features[4]}}</td><td>{{scores[4]}}</td></tr>
+                  <tr><td>{{features[5]}}</td><td>{{scores[5]}}</td></tr>
+                  <tr><td>{{features[6]}}</td><td>{{scores[6]}}</td></tr>
+                  <tr><td>{{features[7]}}</td><td>{{scores[7]}}</td></tr>
+                  <tr><td>{{features[8]}}</td><td>{{scores[8]}}</td></tr>
+                  <tr><td>{{features[9]}}</td><td>{{scores[9]}}</td></tr>
+                </tbody>
+              </table>
+              <!-- Table ends here -->    
+
+             
+              <form action="{{ url_for('home')}}" method="post">
+<button id="startBtn" class="btn btn-primary">&laquo; Go Back</button>
+
+              </form>
+
+</br>
+
+               
+
+            </div>
+          </div>
+          <div class="col-md-7">
+            <img src="../static/t4.png" class="img-fluid m-auto d-block" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,2 @@
+rPayloadSum,sPayloadSum,rBytesSum,rMACs,rInterPacketAvg,sPackets,rPackets,rIPs,sPayloadMax,sPshRate,sBytesAvg,sBytesSum,sBytesMin,sBytesMax,sAckDelayAvg,rAddress,rAckDelayAvg,sLoad,sPayloadAvg,rLoad
+48,65,516,2,0.0004377365112304,5,9,1,13.0,1.0,65.0,325,65.0,65.0,0.000386,4,0.00027,717626.412,13.0,1139369.935

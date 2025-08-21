@@ -1,0 +1,2 @@
+protocol_type,flag,src_bytes,dst_bytes,hot,count,srv_count,same_srv_rate,dst_host_count,dst_host_srv_count,dst_host_same_srv_rate,dst_host_diff_srv_rate,dst_host_same_src_port_rate,dst_host_rerror_rate
+1,5,0,0,0,63,1,0.02,1,1,1.0,0.0,1.0,0.0
